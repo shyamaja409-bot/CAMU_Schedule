@@ -115,7 +115,7 @@ Publish the website in the LocalHost.
     </div>
 
     <footer class="bg-dark text-white text-center p-3 mt-4">
-        <p class="mb-0">Prepared by: Your Name</p>
+        <p class="mb-0">Prepared J Shyam Sundar</p>
     </footer>
 
 </body>
